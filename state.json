@@ -655,7 +655,7 @@
     },
     "3vbyqgnswwxq": {
       "name": "Claude for Microsoft 365 add-in missing for some users",
-      "status": "monitoring",
+      "status": "resolved",
       "impact": "major",
       "shortlink": "https://stspg.io/ffdq2qfv8frk",
       "seenUpdateIds": [
