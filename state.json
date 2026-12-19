@@ -664,6 +664,15 @@
         "nkf17x170x9n",
         "7d8r8dpq7ymm"
       ]
+    },
+    "km1ylh66ddcx": {
+      "name": "Some users unable to sign in with Apple on the Claude iOS app",
+      "status": "investigating",
+      "impact": "minor",
+      "shortlink": "https://stspg.io/l42xrw8rf59h",
+      "seenUpdateIds": [
+        "bpfg9qtxwpfl"
+      ]
     }
   }
 }
